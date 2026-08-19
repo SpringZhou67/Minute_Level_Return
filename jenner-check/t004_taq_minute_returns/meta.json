@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_taq_minute_returns",
+  "source_file": "Minute_Level/ProgramMinuteLevelReturn.sas",
+  "source_blob_sha": "f65b98334de23e3cde59a9ee987d49054be588ac",
+  "source_commit": "6f533f81f7d91d0fdc94d3ae64bbf06e5002d493",
+  "notes": "The %dailytaq macro: NBBO quote-condition filtering, spread/midpoint calc, minute-level trade aggregation, and log-return merge by exact sym_root/date/time_m. WRDS TAQ wildcard-member libnames (nbbo.nbbom_&dateprefix:, ct.ctm_&dateprefix:) swapped for small inline mock NBBO/trade datasets with overlapping timestamps so the merge produces matches; %sysget(DATEPREFIX)/%sysget(SUBSAMPLE) swapped for plain %let so the macro doesn't depend on the Grid Engine job environment."
+}

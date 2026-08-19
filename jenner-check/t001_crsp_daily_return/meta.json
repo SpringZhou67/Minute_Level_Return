@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_crsp_daily_return",
+  "source_file": "Daily_Level/Daily Return From CRSP.sas",
+  "source_blob_sha": "2d341c3f2b96ca0ef81af32ef37d385ea26066d8",
+  "source_commit": "6f533f81f7d91d0fdc94d3ae64bbf06e5002d493",
+  "notes": "PROC SQL filter + two-key merge with crsp.dsenames + by-TICKER PROC MEANS on daily returns; the WRDS libname crsp.dsf/crsp.dsenames swapped for small inline mock datasets with the same PERMNO/DATE/RET and PERMNO/TICKER/TRDSTAT/PRIMEXCH columns."
+}
