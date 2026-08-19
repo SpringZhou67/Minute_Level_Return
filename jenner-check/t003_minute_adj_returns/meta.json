@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_minute_adj_returns",
+  "source_file": "Minute_Level/MinuteAdj.sas",
+  "source_blob_sha": "bbdadf6bc4d9942a566556d9c33c1452fdb2dab3",
+  "source_commit": "6f533f81f7d91d0fdc94d3ae64bbf06e5002d493",
+  "notes": "Full split/dividend price adjustment, log-return recompute, delisting-date masking, and overnight-return derivation; the four chained WRDS libnames (scratch.combined_minutereturns, crsp.dsenames, crsp.dse, crsp.dsedelist) swapped for small inline mock datasets with matching columns. Captured run has exit_code=1 with three harmless WARNINGs (unreferenced DROP-list variables) that are present in the author's own script as written -- not an adaptation artifact -- so exit_code=1 is pinned as the correct passing result for this bundle."
+}

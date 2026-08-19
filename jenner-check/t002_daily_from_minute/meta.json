@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_daily_from_minute",
+  "source_file": "Minute_Level/Daily_from_minute.sas",
+  "source_blob_sha": "6087c8b3706245b58487e8ad58a26d901fc99c90",
+  "source_commit": "6f533f81f7d91d0fdc94d3ae64bbf06e5002d493",
+  "notes": "Two-stage PROC MEANS BY-group aggregation (minute returns -> daily mean -> per-ticker summary); the WRDS scratch libname's adjusted_minute_panel swapped for a small inline mock dataset with sym_root/date/adj_iret."
+}

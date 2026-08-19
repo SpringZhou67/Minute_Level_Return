@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-08-19T08:10:14Z",
+  "_captured_run_id": "r_b2ba0f83cda941a3bb07639dc0d157e3",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Option OBS changed to 100.",
+    "NOTE: DATA DailyNBBO",
+    "NOTE: Processing inline DATALINES (6 lines)",
+    "NOTE: Read 6 rows from DATALINES.",
+    "NOTE: Wrote DailyNBBO (6 rows, 13 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,110 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA combined_minutereturns
+
+NOTE: Processing inline DATALINES (9 lines)
+
+NOTE: Read 9 rows from DATALINES.
+NOTE: Wrote combined_minutereturns (9 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dsenames
+
+NOTE: Processing inline DATALINES (2 lines)
+
+NOTE: Read 2 rows from DATALINES.
+NOTE: Wrote dsenames (2 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dse
+
+NOTE: Processing inline DATALINES (2 lines)
+
+NOTE: Read 2 rows from DATALINES.
+NOTE: Wrote dse (2 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dsedelist
+
+NOTE: Processing inline DATALINES (2 lines)
+
+NOTE: Read 2 rows from DATALINES.
+NOTE: Wrote dsedelist (2 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=combined_minutereturns
+
+NOTE: Read 9 rows from combined_minutereturns.
+NOTE: Wrote combined_minutereturns (9 rows, 5 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA minutereturns_with_permno
+
+NOTE: Stream 1 processed 9 rows, max BY-group size: 5 (O(1) memory verified)
+NOTE: Stream 2 processed 2 rows, max BY-group size: 1 (O(1) memory verified)
+
+NOTE: Wrote minutereturns_with_permno (9 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=minutereturns_with_permno
+
+NOTE: Read 9 rows from minutereturns_with_permno.
+NOTE: Wrote minutereturns_with_permno (9 rows, 8 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA temp_merged_data
+
+NOTE: Stream 1 processed 9 rows, max BY-group size: 3 (O(1) memory verified)
+NOTE: Stream 2 processed 1 rows, max BY-group size: 1 (O(1) memory verified)
+
+NOTE: Wrote temp_merged_data (9 rows, 14 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA adjusted_minute_panel
+
+WARNING: The variable ADJUST_FACTOR in the DROP, KEEP, or RENAME list has never been referenced.
+WARNING: The variable LAG_PRICE in the DROP, KEEP, or RENAME list has never been referenced.
+WARNING: The variable EX_DIVIDEND_DATE in the DROP, KEEP, or RENAME list has never been referenced.
+NOTE: Stream 1 processed 9 rows, max BY-group size: 5 (O(1) memory verified)
+NOTE: Stream 2 processed 2 rows, max BY-group size: 1 (O(1) memory verified)
+
+NOTE: Wrote adjusted_minute_panel (9 rows, 15 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=adjusted_minute_panel
+
+NOTE: Read 9 rows from adjusted_minute_panel.
+NOTE: Wrote adjusted_minute_panel (9 rows, 15 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC MEANS
+NOTE: Output dataset summary_iret_all has 1 observations and 6 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC MEANS
+NOTE: Output dataset summary_iret_ticker has 2 observations and 7 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC PRINT data=summary_iret_ticker
+
+NOTE: PROC PRINT completed: 2 observations printed, 7 variables
+NOTE: PROC SORT data=adjusted_minute_panel
+
+NOTE: Read 9 rows from adjusted_minute_panel.
+NOTE: Wrote adjusted_minute_panel (9 rows, 15 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA overnight_returns
+
+
+NOTE: Read 9 rows from adjusted_minute_panel.
+NOTE: Wrote overnight_returns (2 rows, 16 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: Output dataset summary_overnight has 2 observations and 5 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC PRINT data=summary_overnight
+
+NOTE: PROC PRINT completed: 2 observations printed, 5 variables

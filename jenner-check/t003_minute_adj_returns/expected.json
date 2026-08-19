@@ -1,0 +1,25 @@
+{
+  "_captured_at": "2026-08-19T08:10:14Z",
+  "_captured_run_id": "r_31f3ee31c6534402886fa94e65e48ae0",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: Option OBS changed to 100.",
+    "NOTE: DATA combined_minutereturns",
+    "NOTE: Processing inline DATALINES (9 lines)",
+    "NOTE: Read 9 rows from DATALINES.",
+    "NOTE: Wrote combined_minutereturns (9 rows, 5 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": [
+      "The variable ADJUST_FACTOR in the DROP, KEEP, or RENAME list has never been referenced.",
+      "The variable LAG_PRICE in the DROP, KEEP, or RENAME list has never been referenced.",
+      "The variable EX_DIVIDEND_DATE in the DROP, KEEP, or RENAME list has never been referenced."
+    ]
+  }
+}
